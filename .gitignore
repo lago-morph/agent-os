@@ -216,3 +216,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# beads (bd) runtime files
+*.gate.lock*
+.beads-credential-key
